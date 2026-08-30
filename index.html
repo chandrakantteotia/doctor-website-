@@ -1,0 +1,3945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#7C9A6B" />
+
+  <title>Dr. Uma Sharma | Gynecologist & Obstetrician</title>
+  <meta
+    name="description"
+    content="Dr. Uma Sharma — Senior Gynecologist & Obstetrician providing compassionate care for every stage of womanhood."
+  />
+
+  <!-- Fonts: DM Sans, Playfair Display italic/regular, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- AOS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+  />
+
+  <style>
+    :root {
+      --sage: #6A8E5C;
+      --sage-dark: #4A6B3E;
+      --sage-deep: #2A4023;
+      --sage-light: #E4ECE0;
+      --sage-tint: rgba(106, 142, 92, 0.08);
+
+      --blush: #E6B5B9;
+      --blush-dark: #B9767C;
+      --blush-light: #F9ECEE;
+      --blush-tint: rgba(230, 181, 185, 0.12);
+
+      --gold: #C5A059;
+      --gold-light: #FBF4E4;
+      --gold-dark: #9A7B38;
+      --gold-gradient: linear-gradient(135deg, #D4AF37 0%, #C5A059 45%, #E8CD78 100%);
+
+      --cream: #FAF9F5;
+      --cream-warm: #F4F1EA;
+      --white: #ffffff;
+      --charcoal: #1E2522;
+      --charcoal-light: #2D3632;
+      --muted: #627066;
+
+      --glass: rgba(255,255,255,.76);
+      --glass-card: rgba(255,255,255,.86);
+      --glass-border: rgba(255,255,255,.8);
+      --glass-border-gold: rgba(197, 160, 89, 0.35);
+
+      --shadow: 0 25px 60px rgba(35,50,40,.09);
+      --shadow-soft: 0 12px 35px rgba(35,50,40,.06);
+      --shadow-luxury: 0 30px 70px -15px rgba(25, 45, 30, 0.13), 0 10px 25px -5px rgba(0, 0, 0, 0.04);
+      --shadow-glow: 0 0 35px rgba(106, 142, 92, 0.22);
+      --shadow-gold: 0 12px 30px rgba(197, 160, 89, 0.25);
+
+      --radius-xl: 36px;
+      --radius-lg: 28px;
+      --radius-md: 20px;
+      --radius-sm: 14px;
+
+      --transition: .35s cubic-bezier(.2,.8,.2,1);
+      --transition-smooth: .5s cubic-bezier(.16, 1, .3, 1);
+    }
+
+    /* Custom Luxury Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--cream);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #c3d1be;
+      border-radius: 10px;
+      border: 2px solid var(--cream);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--sage);
+    }
+
+    /* Scroll Progress Bar */
+    .scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, #6A8E5C 0%, #C5A059 50%, #E6B5B9 100%);
+      z-index: 100002;
+      transition: width 0.1s linear;
+      box-shadow: 0 0 10px rgba(197, 160, 89, 0.6);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      color: var(--charcoal);
+      background:
+        radial-gradient(circle at 8% 12%, rgba(230,181,185,.20), transparent 28%),
+        radial-gradient(circle at 92% 18%, rgba(106,142,92,.18), transparent 30%),
+        radial-gradient(circle at 50% 60%, rgba(197,160,89,.06), transparent 45%),
+        var(--cream);
+      overflow-x: hidden;
+      selection-background-color: var(--sage-light);
+    }
+
+    ::selection {
+      background: #dfe8db;
+      color: var(--charcoal);
+    }
+
+    body.loaded {
+      overflow-x: hidden;
+    }
+
+    h1,h2,h3,h4 {
+      font-family: "Playfair Display", serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: 0;
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    /* ================= PRELOADER ================= */
+
+    #preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity .6s ease, visibility .6s ease;
+    }
+
+    #preloader.hide {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .loader {
+      text-align: center;
+    }
+
+    .medical-heart {
+      width: 75px;
+      height: 75px;
+      border-radius: 50%;
+      background: rgba(124,154,107,.12);
+      display: grid;
+      place-items: center;
+      position: relative;
+      animation: pulse 1.5s infinite;
+    }
+
+    .medical-heart::before {
+      content: "✚";
+      color: var(--sage);
+      font-size: 30px;
+      font-weight: 700;
+    }
+
+    .loader p {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 14px;
+      letter-spacing: .08em;
+    }
+
+    @keyframes pulse {
+      0%,100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(124,154,107,.25);
+      }
+
+      50% {
+        transform: scale(1.08);
+        box-shadow: 0 0 0 18px rgba(124,154,107,0);
+      }
+    }
+
+    /* ================= TOP UTILITY ANNOUNCEMENT BAR ================= */
+
+    .top-announcement {
+      background: linear-gradient(90deg, #1C271E 0%, #2A3C2D 50%, #1A261C 100%);
+      color: rgba(255,255,255,.92);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: .02em;
+      padding: 8px 0;
+      position: relative;
+      z-index: 1001;
+      border-bottom: 1px solid rgba(197, 160, 89, 0.3);
+    }
+
+    .top-announcement-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .announcement-left,
+    .announcement-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pulse-indicator {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #25D366;
+      display: inline-block;
+      box-shadow: 0 0 8px #25D366;
+      animation: pulse 1.6s infinite;
+    }
+
+    .announcement-sep {
+      color: rgba(255,255,255,.3);
+    }
+
+    .announcement-badge {
+      background: rgba(197, 160, 89, 0.22);
+      color: #F1D78A;
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      border: 1px solid rgba(197, 160, 89, 0.4);
+    }
+
+    .announcement-link {
+      color: #E4ECE0;
+      font-weight: 600;
+      transition: color .2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .announcement-link:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 820px) {
+      .top-announcement { display: none; }
+    }
+
+    /* ================= NAVBAR ================= */
+
+    .navbar {
+      position: fixed;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1180px, calc(100% - 32px));
+      z-index: 1000;
+      padding: 10px 22px;
+      border: 1px solid rgba(255,255,255,.9);
+      background: rgba(255,255,255,.82);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border-radius: 100px;
+      box-shadow:
+        0 20px 45px -10px rgba(35,50,40,.09),
+        0 0 0 1px rgba(197,160,89,.15);
+      transition: all .35s ease;
+    }
+
+    .navbar.scrolled {
+      top: 10px;
+      background: rgba(255,255,255,.94);
+      box-shadow:
+        0 20px 50px -10px rgba(35,50,40,.15),
+        0 0 0 1px rgba(197,160,89,.28);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+    }
+
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #6A8E5C 0%, #4A6B3E 100%);
+      color: #FAF3E0;
+      display: grid;
+      place-items: center;
+      box-shadow:
+        inset 1px 1px 2px rgba(255,255,255,.5),
+        0 8px 18px rgba(106,142,92,.28);
+      border: 1px solid rgba(255,255,255,.4);
+      flex-shrink: 0;
+    }
+
+    .logo-text span {
+      display: block;
+      font-family: "Playfair Display", serif;
+      font-size: 18px;
+      line-height: 1.2;
+      color: var(--charcoal);
+    }
+
+    .logo-text small {
+      display: block;
+      color: var(--muted);
+      font-size: 9.5px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      padding: 8px 14px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--charcoal);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      background: rgba(106,142,92,.12);
+      color: var(--sage-dark);
+    }
+
+    .nav-cta {
+      background: linear-gradient(135deg, #6A8E5C 0%, #4A6B3E 100%) !important;
+      color: white !important;
+      padding: 10px 22px !important;
+      border-radius: 100px !important;
+      font-weight: 700 !important;
+      font-size: 13px !important;
+      box-shadow:
+        0 8px 20px rgba(106,142,92,.32),
+        inset 0 1px 1px rgba(255,255,255,.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(106,142,92,.42);
+      background: linear-gradient(135deg, #749c65 0%, #527545 100%) !important;
+    }
+
+    .mobile-menu {
+      display: none;
+      background: transparent;
+      font-size: 24px;
+      color: var(--charcoal);
+      cursor: pointer;
+    }
+
+    /* ================= HERO ================= */
+
+    .hero {
+      min-height: 100vh;
+      padding: 165px 0 95px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(2px);
+      pointer-events: none;
+      animation: float 9s ease-in-out infinite;
+    }
+
+    .orb-1 {
+      width: 360px;
+      height: 360px;
+      right: -80px;
+      top: 100px;
+      background: radial-gradient(circle, rgba(106,142,92,.22) 0%, rgba(106,142,92,0) 70%);
+    }
+
+    .orb-2 {
+      width: 280px;
+      height: 280px;
+      left: -90px;
+      bottom: 50px;
+      background: radial-gradient(circle, rgba(230,181,185,.26) 0%, rgba(230,181,185,0) 70%);
+      animation-delay: -3s;
+    }
+
+    .orb-3 {
+      width: 120px;
+      height: 120px;
+      right: 32%;
+      top: 18%;
+      background: radial-gradient(circle, rgba(197,160,89,.22) 0%, rgba(197,160,89,0) 70%);
+      animation-delay: -5s;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translate3d(0,0,0); }
+      50% { transform: translate3d(0,-24px,12px); }
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.12fr .88fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 16px;
+      border-radius: 100px;
+      background: rgba(106,142,92,.10);
+      border: 1px solid rgba(106,142,92,.25);
+      color: var(--sage-dark);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      box-shadow: 0 4px 12px rgba(106,142,92,.08);
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      background: var(--sage);
+      border-radius: 50%;
+      box-shadow: 0 0 0 5px rgba(106,142,92,.14);
+    }
+
+    .hero h1 {
+      font-size: clamp(48px, 6.2vw, 84px);
+      line-height: 1.04;
+      margin: 22px 0 20px;
+      letter-spacing: -.035em;
+      color: var(--charcoal);
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      font-family: "Playfair Display", serif;
+      background: linear-gradient(135deg, #4A6B3E 0%, #C5A059 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    .hero h1 span {
+      display: block;
+      font-size: .44em;
+      letter-spacing: -.01em;
+      color: var(--sage);
+      -webkit-text-fill-color: var(--sage);
+      margin-top: 10px;
+      font-family: "Playfair Display", serif;
+      font-style: normal;
+    }
+
+    .hero-subtitle {
+      max-width: 580px;
+      color: var(--muted);
+      font-size: 17.5px;
+      line-height: 1.8;
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      margin-top: 32px;
+      display: flex;
+      gap: 13px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 52px;
+      padding: 0 24px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .btn-primary {
+      color: white;
+      background: linear-gradient(135deg, #6A8E5C 0%, #4A6B3E 100%);
+      box-shadow:
+        0 12px 25px rgba(106,142,92,.32),
+        inset 0 1px 2px rgba(255,255,255,.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 32px rgba(106,142,92,.4);
+      background: linear-gradient(135deg, #749c65 0%, #527545 100%);
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,.8);
+      border: 1px solid rgba(197,160,89,.35);
+      color: var(--charcoal);
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-3px);
+      background: white;
+      border-color: var(--gold);
+      box-shadow: 0 10px 25px rgba(197,160,89,.2);
+      color: var(--gold-dark);
+    }
+
+    .btn-wa-hero {
+      background: linear-gradient(135deg, #25D366 0%, #1da851 100%);
+      color: white;
+      box-shadow: 0 10px 22px rgba(37,211,102,.28);
+    }
+
+    .btn-wa-hero:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 28px rgba(37,211,102,.38);
+      background: linear-gradient(135deg, #28e06c 0%, #1eaf54 100%);
+    }
+
+    .trust-row {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .trust-badge {
+      padding: 13px 14px;
+      background: rgba(255,255,255,.72);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,.9);
+      border-radius: 16px;
+      box-shadow: var(--shadow-soft);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+      transition: var(--transition);
+    }
+
+    .trust-badge:hover {
+      transform: translateY(-3px);
+      background: white;
+      box-shadow: var(--shadow);
+      border-color: rgba(197,160,89,.35);
+    }
+
+    .trust-badge strong {
+      display: block;
+      color: var(--sage-dark);
+      font-size: 17px;
+      margin-bottom: 2px;
+      font-family: "Playfair Display", serif;
+    }
+
+    /* ================= DOCTOR STAGE (HERO) ================= */
+
+    .doctor-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      perspective: 1200px;
+    }
+
+    .doctor-showcase {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      transform-style: preserve-3d;
+      transition: transform .6s cubic-bezier(.2,.8,.2,1);
+    }
+
+    .doctor-stage:hover .doctor-showcase {
+      transform: rotateY(-3deg) rotateX(2deg) translateY(-6px);
+    }
+
+    .doctor-photo-frame {
+      position: relative;
+      width: 100%;
+      border-radius: 34px;
+      overflow: hidden;
+      background: #F4F1EA;
+      border: 2px solid rgba(255,255,255,.95);
+      box-shadow:
+        0 30px 70px -10px rgba(35,50,40,.20),
+        0 0 0 1px rgba(197,160,89,.3);
+    }
+
+    .doctor-main-photo {
+      width: 100%;
+      height: 530px;
+      display: block;
+      object-fit: cover;
+      object-position: center top;
+      transition: transform .7s ease;
+    }
+
+    .doctor-stage:hover .doctor-main-photo {
+      transform: scale(1.02);
+    }
+
+    .doctor-photo-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(28,39,30,0.55) 0%, transparent 45%);
+      pointer-events: none;
+    }
+
+    .gold-medallion-badge {
+      position: absolute;
+      right: -15px;
+      top: 35px;
+      width: 108px;
+      height: 108px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(18px);
+      border: 2px solid #D4AF37;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      box-shadow:
+        0 15px 35px rgba(197,160,89,.32),
+        inset 0 0 15px rgba(212,175,55,.12);
+      transform: rotate(6deg);
+      animation: gentleRotate 8s ease-in-out infinite alternate;
+    }
+
+    @keyframes gentleRotate {
+      from { transform: rotate(4deg); }
+      to { transform: rotate(10deg); }
+    }
+
+    .medallion-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1.1;
+    }
+
+    .medallion-icon {
+      font-size: 15px;
+    }
+
+    .medallion-inner strong {
+      color: #9A7B38;
+      font-family: "Playfair Display", serif;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1;
+      margin-top: 1px;
+    }
+
+    .medallion-inner small {
+      color: var(--muted);
+      font-size: 8.5px;
+      letter-spacing: .06em;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .doctor-float-id {
+      position: absolute;
+      left: -12px;
+      bottom: 25px;
+      padding: 14px 18px;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,.95);
+      border-radius: 20px;
+      box-shadow: 0 16px 40px rgba(0,0,0,.12);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 3;
+    }
+
+    .doctor-status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #25D366;
+      box-shadow: 0 0 10px #25D366;
+      animation: pulse 1.6s infinite;
+      flex-shrink: 0;
+    }
+
+    .doctor-float-id strong {
+      display: block;
+      font-family: "Playfair Display", serif;
+      font-size: 16px;
+      color: var(--charcoal);
+    }
+
+    .doctor-float-id span {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 500;
+      margin-top: 1px;
+    }
+
+    .doctor-float-stat {
+      position: absolute;
+      right: 15px;
+      bottom: 28px;
+      padding: 11px 16px;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,.95);
+      border-radius: 18px;
+      box-shadow: 0 16px 40px rgba(0,0,0,.12);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      z-index: 3;
+    }
+
+    .doctor-float-stat .stat-emoji {
+      font-size: 20px;
+    }
+
+    .doctor-float-stat strong {
+      display: block;
+      font-family: "Playfair Display", serif;
+      font-size: 16px;
+      color: var(--sage-dark);
+      line-height: 1;
+    }
+
+    .doctor-float-stat small {
+      display: block;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    /* ================= SECTION COMMON ================= */
+
+    section {
+      padding: 110px 0;
+      position: relative;
+    }
+
+    .section-heading {
+      max-width: 680px;
+      margin-bottom: 55px;
+    }
+
+    .section-heading.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-label {
+      color: var(--sage-dark);
+      text-transform: uppercase;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      margin-bottom: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-label::before {
+      content: "✦";
+      color: var(--gold);
+      font-size: 12px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(38px, 5vw, 56px);
+      line-height: 1.08;
+      letter-spacing: -.03em;
+      color: var(--charcoal);
+    }
+
+    .section-heading p {
+      margin-top: 18px;
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    /* ================= ABOUT SECTION ================= */
+
+    .about {
+      background:
+        radial-gradient(circle at 92% 35%, rgba(106,142,92,.08), transparent 35%),
+        radial-gradient(circle at 8% 65%, rgba(230,181,185,.12), transparent 30%),
+        var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: .88fr 1.12fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .profile-wrap {
+      perspective: 1000px;
+    }
+
+    .profile-card-luxury {
+      position: relative;
+      border-radius: 32px;
+      padding: 12px;
+      background: rgba(255,255,255,.75);
+      border: 1px solid rgba(255,255,255,.9);
+      box-shadow: var(--shadow-luxury);
+      backdrop-filter: blur(16px);
+      transition: transform .4s ease, box-shadow .4s ease;
+    }
+
+    .profile-card-luxury:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .corner-bracket {
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      border-color: var(--gold);
+      border-style: solid;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .corner-bracket.top-left {
+      top: -3px; left: -3px;
+      border-width: 3px 0 0 3px;
+      border-top-left-radius: 8px;
+    }
+    .corner-bracket.top-right {
+      top: -3px; right: -3px;
+      border-width: 3px 3px 0 0;
+      border-top-right-radius: 8px;
+    }
+    .corner-bracket.bottom-left {
+      bottom: -3px; left: -3px;
+      border-width: 0 0 3px 3px;
+      border-bottom-left-radius: 8px;
+    }
+    .corner-bracket.bottom-right {
+      bottom: -3px; right: -3px;
+      border-width: 0 3px 3px 0;
+      border-bottom-right-radius: 8px;
+    }
+
+    .profile-photo-container {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      height: 520px;
+      background: #eee;
+    }
+
+    .profile-image-luxury {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      transition: transform .6s ease;
+    }
+
+    .profile-card-luxury:hover .profile-image-luxury {
+      transform: scale(1.03);
+    }
+
+    .profile-caption-luxury {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      padding: 22px;
+      border-radius: 20px;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,.9);
+      box-shadow: 0 15px 35px rgba(0,0,0,.1);
+    }
+
+    .profile-badge-gold {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 50px;
+      background: var(--gold-light);
+      color: var(--gold-dark);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      border: 1px solid rgba(197,160,89,.35);
+    }
+
+    .profile-caption-luxury h3 {
+      font-size: 24px;
+      color: var(--charcoal);
+      margin-bottom: 4px;
+    }
+
+    .profile-caption-luxury p {
+      font-size: 12.5px;
+      color: var(--sage-dark);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .profile-caption-luxury small {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .editorial-quote {
+      position: relative;
+      padding: 24px 28px 24px 34px;
+      background: rgba(255,255,255,.65);
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,.9);
+      border-left: 4px solid var(--gold);
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 30px;
+    }
+
+    .quote-symbol {
+      position: absolute;
+      top: -5px;
+      left: 14px;
+      font-family: "Playfair Display", serif;
+      font-size: 48px;
+      color: var(--gold);
+      line-height: 1;
+      opacity: .4;
+    }
+
+    .editorial-quote p {
+      font-family: "Playfair Display", serif;
+      font-style: italic;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--charcoal);
+      margin-bottom: 10px;
+    }
+
+    .quote-author {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      letter-spacing: .04em;
+    }
+
+    .bio {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 15.5px;
+    }
+
+    .credentials {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 14px;
+    }
+
+    .credential {
+      padding: 20px;
+      border-radius: 20px;
+      background: rgba(255,255,255,.76);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255,255,255,.9);
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .credential:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      background: white;
+      border-color: rgba(197,160,89,.35);
+    }
+
+    .credential-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--gold-light);
+      color: var(--gold-dark);
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      margin-bottom: 12px;
+      border: 1px solid rgba(197,160,89,.25);
+    }
+
+    .credential strong {
+      display: block;
+      font-size: 15px;
+      color: var(--charcoal);
+      font-family: "Playfair Display", serif;
+    }
+
+    .credential span {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.55;
+    }
+
+    /* ================= SERVICES SECTION ================= */
+
+    .services {
+      background:
+        radial-gradient(circle at 10% 20%, rgba(106,142,92,.08), transparent 30%),
+        #F5F7F3;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      padding: 32px 28px;
+      border-radius: 26px;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255,255,255,.95);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-luxury);
+      background: white;
+      border-color: rgba(106,142,92,.3);
+    }
+
+    .service-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .service-number {
+      font-family: "Playfair Display", serif;
+      color: var(--gold);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .08em;
+    }
+
+    .service-icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: rgba(106,142,92,.12);
+      color: var(--sage-dark);
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      box-shadow: 0 6px 16px rgba(106,142,92,.12);
+      border: 1px solid rgba(106,142,92,.2);
+      transition: var(--transition);
+    }
+
+    .service-card:hover .service-icon-box {
+      background: var(--sage);
+      color: white;
+      transform: scale(1.08);
+      box-shadow: 0 8px 20px rgba(106,142,92,.3);
+    }
+
+    .service-card h3 {
+      font-size: 22px;
+      color: var(--charcoal);
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 13.5px;
+      margin-bottom: 16px;
+    }
+
+    .service-bullets {
+      list-style: none;
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid rgba(0,0,0,.06);
+      margin-bottom: 18px;
+    }
+
+    .service-bullets li {
+      font-size: 12px;
+      color: var(--charcoal);
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .service-bullets li::before {
+      content: "✓";
+      color: var(--sage-dark);
+      font-weight: 800;
+      font-size: 12px;
+    }
+
+    .service-wa-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgba(106,142,92,.08);
+      color: var(--sage-dark);
+      font-size: 12.5px;
+      font-weight: 700;
+      border: 1px solid rgba(106,142,92,.18);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .service-card:hover .service-wa-btn {
+      background: var(--sage);
+      color: white;
+      border-color: var(--sage);
+      box-shadow: 0 6px 16px rgba(106,142,92,.25);
+    }
+
+    /* ================= CLINIC & CARE GALLERY ================= */
+
+    .gallery {
+      overflow: hidden;
+      padding: 90px 0;
+    }
+
+    .gallery-filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .gallery-filter-btn {
+      padding: 9px 20px;
+      border-radius: 100px;
+      background: rgba(255,255,255,.8);
+      border: 1px solid rgba(124,154,107,.25);
+      color: var(--charcoal);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      backdrop-filter: blur(10px);
+    }
+
+    .gallery-filter-btn:hover {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      border-color: var(--sage);
+      transform: translateY(-2px);
+    }
+
+    .gallery-filter-btn.active {
+      background: var(--sage);
+      color: white;
+      border-color: var(--sage);
+      box-shadow: 0 6px 18px rgba(124,154,107,.35);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .gallery-item {
+      border-radius: 22px;
+      overflow: hidden;
+      background: rgba(255,255,255,.85);
+      border: 1px solid rgba(255,255,255,.9);
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-thumb-wrap {
+      position: relative;
+      width: 100%;
+      height: 210px;
+      overflow: hidden;
+      background: #eee;
+    }
+
+    .gallery-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(.2,.8,.2,1);
+      display: block;
+    }
+
+    .gallery-item:hover .gallery-thumb-wrap img {
+      transform: scale(1.08);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(45,52,54,.65) 0%, transparent 65%);
+      opacity: 0;
+      transition: opacity .35s ease;
+      display: flex;
+      align-items: flex-end;
+      padding: 16px;
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-zoom-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 50px;
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(8px);
+      color: var(--charcoal);
+      font-size: 11px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(0,0,0,.15);
+    }
+
+    .gallery-info {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .gallery-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(124,154,107,.14);
+      color: var(--sage-dark);
+      margin-bottom: 8px;
+    }
+
+    .gallery-tag.maternity {
+      background: rgba(232,180,184,.28);
+      color: #9d5559;
+    }
+
+    .gallery-tag.equipment {
+      background: rgba(212,175,55,.16);
+      color: #8c7220;
+    }
+
+    .gallery-item h4 {
+      font-size: 17px;
+      color: var(--charcoal);
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .gallery-item p {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* Lightbox Modal */
+    .gallery-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      animation: fadeIn .3s ease;
+    }
+
+    .gallery-lightbox.active {
+      display: flex;
+    }
+
+    .lightbox-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(20,24,24,.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .lightbox-content {
+      position: relative;
+      z-index: 2;
+      max-width: 880px;
+      width: 100%;
+      text-align: center;
+      animation: zoomIn .35s ease;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -45px;
+      right: 0;
+      background: rgba(255,255,255,.2);
+      color: white;
+      border: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 22px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: var(--transition);
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255,255,255,.45);
+      transform: scale(1.1);
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 75vh;
+      border-radius: 18px;
+      box-shadow: 0 30px 80px rgba(0,0,0,.5);
+      object-fit: contain;
+    }
+
+    .lightbox-caption {
+      margin-top: 15px;
+      color: white;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    /* ================= FLOATING WHATSAPP BUTTON ================= */
+
+    .whatsapp-float-wrap {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 950;
+    }
+
+    .whatsapp-float {
+      position: relative;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+      color: white;
+      display: grid;
+      place-items: center;
+      box-shadow:
+        0 10px 25px rgba(37,211,102,.45),
+        0 4px 10px rgba(0,0,0,.15);
+      cursor: pointer;
+      border: 0;
+      transition: var(--transition);
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08) translateY(-3px);
+      box-shadow:
+        0 14px 30px rgba(37,211,102,.55),
+        0 6px 14px rgba(0,0,0,.2);
+    }
+
+    .whatsapp-pulse {
+      position: absolute;
+      inset: -5px;
+      border-radius: 50%;
+      border: 2px solid #25D366;
+      animation: waPulse 2s cubic-bezier(.25,0,0,1) infinite;
+      pointer-events: none;
+    }
+
+    @keyframes waPulse {
+      0% {
+        transform: scale(0.95);
+        opacity: 0.9;
+      }
+      70% {
+        transform: scale(1.4);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(1.4);
+        opacity: 0;
+      }
+    }
+
+    .whatsapp-tooltip {
+      position: absolute;
+      right: 72px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: white;
+      color: var(--charcoal);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 20px;
+      box-shadow: var(--shadow-soft);
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(-50%) translateX(10px);
+      transition: var(--transition);
+      border: 1px solid rgba(0,0,0,.06);
+    }
+
+    .whatsapp-float-wrap:hover .whatsapp-tooltip {
+      opacity: 1;
+      transform: translateY(-50%) translateX(0);
+    }
+
+    /* ================= WHATSAPP MODAL ================= */
+
+    .wa-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .wa-modal.open {
+      display: flex;
+    }
+
+    .wa-modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(30, 36, 36, 0.65);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      animation: fadeIn .3s ease;
+    }
+
+    .wa-modal-card {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 480px;
+      background: var(--cream);
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: 0 30px 70px rgba(0,0,0,.3);
+      animation: zoomIn .35s cubic-bezier(.2,.8,.2,1);
+      border: 1px solid rgba(255,255,255,.9);
+    }
+
+    .wa-modal-header {
+      background: linear-gradient(135deg, #128C7E 0%, #075E54 100%);
+      padding: 20px 24px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wa-header-info {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .wa-avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.18);
+      display: grid;
+      place-items: center;
+      border: 2px solid rgba(255,255,255,.3);
+      flex-shrink: 0;
+    }
+
+    .wa-header-info h4 {
+      font-size: 17px;
+      color: white;
+      margin-bottom: 2px;
+    }
+
+    .wa-status {
+      font-size: 11px;
+      color: rgba(255,255,255,.85);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .wa-status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #25D366;
+      display: inline-block;
+      box-shadow: 0 0 8px #25D366;
+      animation: pulse 1.8s infinite;
+    }
+
+    .wa-close {
+      background: rgba(255,255,255,.15);
+      border: 0;
+      color: white;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+
+    .wa-close:hover {
+      background: rgba(255,255,255,.3);
+      transform: rotate(90deg);
+    }
+
+    .wa-modal-body {
+      padding: 22px 24px;
+      max-height: calc(85vh - 90px);
+      overflow-y: auto;
+    }
+
+    .wa-intro {
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .wa-form {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .wa-input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .wa-input-group label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .wa-input-group label .req {
+      color: #dc3545;
+    }
+
+    .wa-input,
+    .wa-select,
+    .wa-textarea {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid rgba(45,52,54,.15);
+      background: white;
+      padding: 10px 13px;
+      font-size: 13px;
+      color: var(--charcoal);
+      outline: none;
+      transition: var(--transition);
+    }
+
+    .wa-input:focus,
+    .wa-select:focus,
+    .wa-textarea:focus {
+      border-color: #25D366;
+      box-shadow: 0 0 0 4px rgba(37,211,102,.12);
+    }
+
+    .wa-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .wa-textarea {
+      resize: vertical;
+      min-height: 54px;
+    }
+
+    .wa-submit-btn {
+      margin-top: 4px;
+      padding: 13px 20px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #25D366 0%, #1da851 100%);
+      color: white;
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 0;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(37,211,102,.3);
+      transition: var(--transition);
+    }
+
+    .wa-submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(37,211,102,.4);
+      background: linear-gradient(135deg, #28e06c 0%, #1eaf54 100%);
+    }
+
+    .wa-form-note {
+      text-align: center;
+      font-size: 10.5px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes zoomIn {
+      from { opacity: 0; transform: scale(0.92); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* ================= TESTIMONIALS ================= */
+
+    .testimonials {
+      background:
+        radial-gradient(circle at 12% 50%, rgba(230,181,185,.16), transparent 35%),
+        radial-gradient(circle at 88% 50%, rgba(106,142,92,.12), transparent 35%),
+        var(--cream);
+    }
+
+    .testimonial-slider {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .testimonial-track {
+      display: flex;
+      transition: transform .6s cubic-bezier(.2,.8,.2,1);
+    }
+
+    .testimonial-slide {
+      min-width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 25px;
+    }
+
+    .quote-card,
+    .review-card {
+      border-radius: 28px;
+      background: rgba(255,255,255,.82);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255,255,255,.95);
+      box-shadow: var(--shadow-luxury);
+      padding: 36px;
+    }
+
+    .quote-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background:
+        linear-gradient(145deg, rgba(106,142,92,.12) 0%, rgba(255,255,255,.85) 100%);
+      border: 1px solid rgba(197,160,89,.3);
+    }
+
+    .quote-mark {
+      font-family: Georgia, serif;
+      font-size: 80px;
+      line-height: .6;
+      color: var(--gold);
+    }
+
+    .quote-card h3 {
+      margin-top: 25px;
+      font-size: 26px;
+      line-height: 1.25;
+      color: var(--charcoal);
+    }
+
+    .verified-patient-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #2F6838;
+      background: #E8F5E9;
+      padding: 4px 10px;
+      border-radius: 20px;
+      border: 1px solid rgba(47, 104, 56, 0.2);
+      margin-bottom: 14px;
+    }
+
+    .review-stars {
+      color: #D4AF37;
+      letter-spacing: 3px;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .review-score {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin-left: 6px;
+      letter-spacing: 0;
+    }
+
+    .review-text {
+      font-family: "Playfair Display", serif;
+      font-size: 22px;
+      line-height: 1.6;
+      margin: 22px 0;
+      color: var(--charcoal);
+      font-style: italic;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--blush-light);
+      color: #86585c;
+      font-weight: 800;
+      font-size: 15px;
+      border: 2px solid white;
+      box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    }
+
+    .review-author strong {
+      display: block;
+      font-size: 14px;
+      color: var(--charcoal);
+    }
+
+    .review-author span {
+      display: block;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .slider-controls-wrap {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .slider-nav-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: white;
+      border: 1px solid rgba(0,0,0,.08);
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      cursor: pointer;
+      transition: var(--transition);
+      color: var(--charcoal);
+    }
+
+    .slider-nav-btn:hover {
+      background: var(--sage);
+      color: white;
+      border-color: var(--sage);
+      transform: scale(1.06);
+    }
+
+    .slider-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .slider-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #d2d8d0;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .slider-dot.active {
+      width: 28px;
+      border-radius: 10px;
+      background: var(--sage);
+    }
+
+    /* ================= CONTACT & APPOINTMENTS ================= */
+
+    .contact {
+      background: #EEF2EB;
+      position: relative;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .88fr 1.12fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .contact-info,
+    .contact-form {
+      border-radius: 32px;
+      padding: 38px;
+      background: rgba(255,255,255,.82);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255,255,255,.95);
+      box-shadow: var(--shadow-luxury);
+    }
+
+    .contact-info h3,
+    .contact-form h3 {
+      font-size: 28px;
+      color: var(--charcoal);
+      margin-bottom: 6px;
+    }
+
+    .contact-intro {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 16px;
+      margin-top: 20px;
+      align-items: flex-start;
+    }
+
+    .contact-icon {
+      flex: 0 0 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: rgba(106,142,92,.12);
+      color: var(--sage-dark);
+      font-size: 18px;
+      border: 1px solid rgba(106,142,92,.2);
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--charcoal);
+    }
+
+    .contact-item span,
+    .contact-item a {
+      display: block;
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.6;
+      margin-top: 3px;
+      transition: color .2s;
+    }
+
+    .contact-item a:hover {
+      color: var(--sage-dark);
+      text-decoration: underline;
+    }
+
+    .map-card-luxury {
+      margin-top: 28px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #e4ece0 0%, #f6e6e8 100%);
+      border: 1px solid rgba(255,255,255,.9);
+      padding: 24px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .map-card-luxury strong {
+      display: block;
+      font-size: 15px;
+      color: var(--charcoal);
+      font-family: "Playfair Display", serif;
+      margin-bottom: 4px;
+    }
+
+    .map-card-luxury p {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .btn-maps {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 18px;
+      border-radius: 100px;
+      background: white;
+      color: var(--sage-dark);
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(0,0,0,.08);
+      transition: var(--transition);
+      border: 1px solid rgba(106,142,92,.25);
+    }
+
+    .btn-maps:hover {
+      background: var(--sage);
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .floating-field {
+      position: relative;
+      margin-bottom: 18px;
+    }
+
+    .floating-field input,
+    .floating-field textarea,
+    .floating-field select {
+      width: 100%;
+      border: 1px solid rgba(45,52,54,.14);
+      border-radius: 14px;
+      background: rgba(255,255,255,.88);
+      outline: none;
+      padding: 20px 16px 9px;
+      color: var(--charcoal);
+      font-size: 13.5px;
+      transition: var(--transition);
+    }
+
+    .floating-field input:focus,
+    .floating-field textarea:focus,
+    .floating-field select:focus {
+      border-color: var(--sage);
+      box-shadow: 0 0 0 4px rgba(106,142,92,.12);
+      background: white;
+    }
+
+    .floating-field textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .floating-field label {
+      position: absolute;
+      top: 15px;
+      left: 16px;
+      color: var(--muted);
+      font-size: 12px;
+      pointer-events: none;
+      transition: .2s ease;
+    }
+
+    .floating-field input:focus + label,
+    .floating-field input:not(:placeholder-shown) + label,
+    .floating-field textarea:focus + label,
+    .floating-field textarea:not(:placeholder-shown) + label {
+      top: 7px;
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--sage-dark);
+    }
+
+    .form-btn-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .btn-submit-apt {
+      flex: 1;
+      min-height: 50px;
+      background: linear-gradient(135deg, #6A8E5C 0%, #4A6B3E 100%);
+      color: white;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 10px 22px rgba(106,142,92,.3);
+      border: 0;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-submit-apt:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(106,142,92,.4);
+      background: linear-gradient(135deg, #749c65 0%, #527545 100%);
+    }
+
+    .btn-wa-direct {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0 20px;
+      min-height: 50px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #25D366 0%, #1da851 100%);
+      color: white;
+      font-weight: 700;
+      font-size: 13.5px;
+      box-shadow: 0 8px 20px rgba(37,211,102,.28);
+      border: 0;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-wa-direct:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(37,211,102,.38);
+      background: linear-gradient(135deg, #28e06c 0%, #1eaf54 100%);
+    }
+
+    /* ================= BACK TO TOP ================= */
+
+    .back-to-top {
+      position: fixed;
+      left: 22px;
+      bottom: 22px;
+      z-index: 950;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.92);
+      border: 1px solid rgba(197, 160, 89, 0.4);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 10px 25px rgba(0,0,0,.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(15px);
+      transition: var(--transition);
+      color: var(--charcoal);
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .back-to-top:hover {
+      background: var(--sage);
+      color: white;
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(106,142,92,.35);
+      border-color: var(--sage);
+    }
+
+    .back-to-top svg {
+      width: 18px;
+      height: 18px;
+      transition: transform .2s ease;
+    }
+
+    .back-to-top:hover svg {
+      transform: translateY(-3px);
+    }
+
+    /* ================= FOOTER ================= */
+
+    footer {
+      padding: 55px 0 25px;
+      background: #27342a;
+      color: white;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr .7fr .7fr;
+      gap: 60px;
+      padding-bottom: 45px;
+    }
+
+    footer .logo {
+      color: white;
+    }
+
+    footer .logo-text small {
+      color: rgba(255,255,255,.55);
+    }
+
+    .footer-about {
+      color: rgba(255,255,255,.62);
+      max-width: 420px;
+      line-height: 1.7;
+      font-size: 13px;
+      margin-top: 18px;
+    }
+
+    .footer-col h4 {
+      font-family: "DM Sans", sans-serif;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-bottom: 18px;
+    }
+
+    .footer-col a {
+      display: block;
+      color: rgba(255,255,255,.62);
+      font-size: 13px;
+      margin-bottom: 11px;
+      transition: .2s;
+    }
+
+    .footer-col a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.10);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: rgba(255,255,255,.45);
+      font-size: 10px;
+      line-height: 1.6;
+    }
+
+    /* ================= FLOATING EMERGENCY ================= */
+
+    .emergency {
+      position: fixed;
+      right: 22px;
+      bottom: 94px;
+      z-index: 900;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 17px;
+      border-radius: 100px;
+      color: white;
+      background: #9d5559;
+      box-shadow:
+        0 15px 35px rgba(157,85,89,.28),
+        inset 0 1px 1px rgba(255,255,255,.2);
+      font-size: 12px;
+      font-weight: 800;
+      transition: var(--transition);
+    }
+
+    .emergency:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(157,85,89,.34);
+    }
+
+    .emergency-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: white;
+      animation: blink 1.3s infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: .3; }
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width: 950px) {
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        left: 10px;
+        right: 10px;
+        top: 70px;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+        border-radius: 18px;
+        background: rgba(255,255,255,.94);
+        backdrop-filter: blur(20px);
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        text-align: center;
+      }
+
+      .mobile-menu {
+        display: block;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 130px;
+      }
+
+      .doctor-stage {
+        min-height: 500px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .testimonial-slide {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media(max-width: 600px) {
+
+      .container {
+        width: min(100% - 28px, 1160px);
+      }
+
+      section {
+        padding: 75px 0;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 125px 0 70px;
+      }
+
+      .hero h1 {
+        font-size: 59px;
+      }
+
+      .hero-subtitle {
+        font-size: 15px;
+      }
+
+      .trust-row {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .doctor-stage {
+        min-height: 440px;
+      }
+
+      .doctor-card {
+        inset: 10px 10px 10px 10px;
+      }
+
+      .doctor-placeholder {
+        min-height: 410px;
+      }
+
+      .gold-badge {
+        width: 80px;
+        height: 80px;
+        right: -4px;
+        top: 25px;
+      }
+
+      .gold-badge strong {
+        font-size: 19px;
+      }
+
+      .doctor-info-float {
+        left: -5px;
+        bottom: 20px;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .credentials {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-info,
+      .contact-form {
+        padding: 23px;
+      }
+
+      .review-text {
+        font-size: 19px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+
+      .emergency {
+        right: 14px;
+        bottom: 84px;
+      }
+
+      .whatsapp-float-wrap {
+        right: 14px;
+        bottom: 16px;
+      }
+    }
+
+    @media(prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="loader">
+      <div class="medical-heart"></div>
+      <p>Preparing compassionate care...</p>
+    </div>
+  </div>
+
+  <!-- TOP UTILITY ANNOUNCEMENT BAR -->
+  <div class="top-announcement">
+    <div class="container top-announcement-inner">
+      <div class="announcement-left">
+        <span class="pulse-indicator"></span>
+        <span>Dr. Uma Sharma • Senior Consultant Gynecologist &amp; Obstetrician</span>
+        <span class="announcement-sep">|</span>
+        <span class="announcement-badge">Akhil Memorial Hospital</span>
+      </div>
+      <div class="announcement-right">
+        <span>Mon – Sat: 10:00 AM – 6:00 PM</span>
+        <span class="announcement-sep">|</span>
+        <a href="https://wa.me/919968777473" target="_blank" class="announcement-link">
+          <span>Direct WhatsApp: +91 99687 77473</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="mainNavbar">
+    <div class="nav-inner">
+
+      <a href="#home" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span>Dr. Uma Sharma</span>
+          <small>Senior Gyn &amp; Obstetrician • Akhil Memorial</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About Doctor</a>
+        <a href="#services">Specialties</a>
+        <a href="#gallery">Clinic Gallery</a>
+        <a href="#testimonials">Patient Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-cta">✦ Book Consultation</a>
+      </nav>
+
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation menu">
+        ☰
+      </button>
+
+    </div>
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+
+      <div class="container hero-grid">
+
+        <div data-aos="fade-up">
+
+          <div class="eyebrow">
+            ✦ Senior Gynecologist &amp; Obstetrician • 45+ Years Experience
+          </div>
+
+          <h1>
+            Compassionate Care for <br>
+            <em>Every Stage of Womanhood.</em>
+          </h1>
+
+          <p class="hero-subtitle">
+            Trusted by more than three generations of families. Delivering thoughtful, evidence-based obstetric, fertility, and gynecological care at Akhil Memorial Hospital.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Book Consultation <span>→</span>
+            </a>
+
+            <button type="button" class="btn btn-wa-hero" id="heroWaBtn">
+              <span>💬</span> WhatsApp Desk
+            </button>
+
+            <a href="#gallery" class="btn btn-secondary">
+              View Clinic Gallery
+            </a>
+          </div>
+
+          <div class="trust-row">
+
+            <div class="trust-badge">
+              <strong>45+ Years</strong>
+              Clinical Mastery
+            </div>
+
+            <div class="trust-badge">
+              <strong>50,000+</strong>
+              Safe Deliveries
+            </div>
+
+            <div class="trust-badge">
+              <strong>FIRM Fellow</strong>
+              Reproductive Medicine
+            </div>
+
+            <div class="trust-badge">
+              <strong>⭐ 4.9 / 5</strong>
+              Patient Trust Score
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="doctor-stage" data-aos="fade-left">
+
+          <div class="doctor-showcase">
+            <div class="doctor-photo-frame">
+              <img
+                src="https://res.cloudinary.com/kgqfbt78/image/upload/v1787225359/dr_uma_lvbpv8.jpg"
+                alt="Dr. Uma Sharma - Senior Gynecologist &amp; Obstetrician"
+                class="doctor-main-photo"
+              />
+              <div class="doctor-photo-overlay"></div>
+            </div>
+
+            <!-- Floating Gold Medallion Badge -->
+            <div class="gold-medallion-badge">
+              <div class="medallion-inner">
+                <span class="medallion-icon">🏅</span>
+                <strong>45+</strong>
+                <small>YEARS OF<br>EXCELLENCE</small>
+              </div>
+            </div>
+
+            <!-- Floating Doctor ID Badge -->
+            <div class="doctor-float-id">
+              <div class="doctor-status-dot"></div>
+              <div>
+                <strong>Dr. Uma Sharma</strong>
+                <span>Senior Consultant • Akhil Memorial</span>
+              </div>
+            </div>
+
+            <!-- Floating Stat Badge -->
+            <div class="doctor-float-stat">
+              <span class="stat-emoji">👶</span>
+              <div>
+                <strong>50,000+</strong>
+                <small>Safe Deliveries</small>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+      <div class="container">
+
+        <div class="section-heading" data-aos="fade-up">
+          <div class="section-label">ABOUT DR. UMA SHARMA</div>
+          <h2>Four Decades of Medical Wisdom, Devoted to Every Woman.</h2>
+          <p>
+            Personalized obstetric and gynecological care built around trust, dignity,
+            clinical mastery, and empathetic listening at Akhil Memorial Hospital.
+          </p>
+        </div>
+
+        <div class="about-grid">
+
+          <div class="profile-wrap" id="tiltCard" data-aos="fade-right">
+
+            <div class="profile-card-luxury">
+              <div class="corner-bracket top-left"></div>
+              <div class="corner-bracket top-right"></div>
+              <div class="corner-bracket bottom-left"></div>
+              <div class="corner-bracket bottom-right"></div>
+
+              <div class="profile-photo-container">
+                <img
+                  src="https://res.cloudinary.com/kgqfbt78/image/upload/v1787225359/dr_uma_lvbpv8.jpg"
+                  alt="Dr. Uma Sharma - Senior Gynecologist &amp; Obstetrician"
+                  class="profile-image-luxury"
+                />
+
+                <div class="profile-caption-luxury">
+                  <span class="profile-badge-gold">Women's Health Specialist</span>
+                  <h3>Dr. Uma Sharma</h3>
+                  <p>MBBS, MS (Obstetrics &amp; Gynecology), FIRM</p>
+                  <small>Senior Consultant • Akhil Memorial Hospital</small>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div data-aos="fade-left">
+
+            <div class="editorial-quote">
+              <div class="quote-symbol">“</div>
+              <p>
+                Every woman's healthcare journey deserves dignity, unhurried attention, and deep empathy. My life's calling is guiding mothers and families with medical precision and genuine compassion.
+              </p>
+              <div class="quote-author">— Dr. Uma Sharma, Senior Consultant</div>
+            </div>
+
+            <p class="bio">
+              With over 45 years of clinical practice, Dr. Uma Sharma is widely regarded as one of the region's most experienced and compassionate obstetricians and gynecologists. She has safely delivered more than 50,000 babies and counselled countless families through complex pregnancies and fertility challenges.
+            </p>
+
+            <p class="bio" style="margin-top: 14px;">
+              From adolescent PCOS concerns to high-risk childbirth, minimally invasive laparoscopic surgery, and smooth menopausal transitions, Dr. Sharma crafts personalized, holistic treatment plans tailored to each woman's body and aspirations.
+            </p>
+
+            <div class="credentials">
+
+              <div class="credential">
+                <div class="credential-icon">✦</div>
+                <strong>45+ Years Practice</strong>
+                <span>Four decades of leadership in obstetrics and women's health.</span>
+              </div>
+
+              <div class="credential">
+                <div class="credential-icon">👶</div>
+                <strong>50,000+ Childbirths</strong>
+                <span>Generations of mothers safely guided through normal and complex deliveries.</span>
+              </div>
+
+              <div class="credential">
+                <div class="credential-icon">🏅</div>
+                <strong>Reproductive Medicine</strong>
+                <span>Fellowship-trained in reproductive medicine, fertility, and hormonal balance.</span>
+              </div>
+
+              <div class="credential">
+                <div class="credential-icon">🌿</div>
+                <strong>Patient-Centred Care</strong>
+                <span>Unhurried consultations focused on patient comfort and shared decision-making.</span>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+
+      <div class="container">
+
+        <div class="section-heading center" data-aos="fade-up">
+          <div class="section-label">SPECIALIZED CLINICAL SERVICES</div>
+          <h2>Comprehensive, Compassionate Care for Every Woman.</h2>
+          <p>
+            Advanced diagnostic accuracy combined with thoughtful clinical empathy across reproductive, maternal, and mature women's health.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <!-- Service 1 -->
+          <article class="service-card" data-aos="fade-up">
+            <div class="service-top-row">
+              <span class="service-number">01</span>
+              <div class="service-icon-box">♡</div>
+            </div>
+            <h3>Prenatal &amp; Postnatal Care</h3>
+            <p>Comprehensive antenatal monitoring, continuous fetal assessment, customized birth plans, and dedicated postnatal recovery support.</p>
+            <ul class="service-bullets">
+              <li>Routine trimester ultrasound screenings</li>
+              <li>Personalized natural birth preparation</li>
+              <li>Postpartum &amp; newborn lactation support</li>
+            </ul>
+            <button type="button" class="service-wa-btn" data-service="Prenatal &amp; Postnatal Care">
+              Inquire on WhatsApp <span>→</span>
+            </button>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="service-top-row">
+              <span class="service-number">02</span>
+              <div class="service-icon-box">✚</div>
+            </div>
+            <h3>High-Risk Pregnancy Care</h3>
+            <p>Specialized multidisciplinary management for gestational diabetes, hypertension, twin pregnancies, and previous complications.</p>
+            <ul class="service-bullets">
+              <li>Continuous maternal-fetal surveillance</li>
+              <li>Advanced doppler blood flow studies</li>
+              <li>24/7 emergency institutional support</li>
+            </ul>
+            <button type="button" class="service-wa-btn" data-service="High-Risk Pregnancy Management">
+              Inquire on WhatsApp <span>→</span>
+            </button>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="service-top-row">
+              <span class="service-number">03</span>
+              <div class="service-icon-box">◎</div>
+            </div>
+            <h3>Fertility &amp; Conception Care</h3>
+            <p>Evidence-based evaluation and compassionate guidance for couples experiencing difficulty conceiving, backed by FIRM fellowship training.</p>
+            <ul class="service-bullets">
+              <li>Follicular tracking &amp; ovulation induction</li>
+              <li>Hormonal profiling &amp; semen analysis review</li>
+              <li>Pre-conception nutritional optimization</li>
+            </ul>
+            <button type="button" class="service-wa-btn" data-service="Fertility &amp; Conception Counseling">
+              Inquire on WhatsApp <span>→</span>
+            </button>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card" data-aos="fade-up">
+            <div class="service-top-row">
+              <span class="service-number">04</span>
+              <div class="service-icon-box">◌</div>
+            </div>
+            <h3>PCOS &amp; Hormonal Balance</h3>
+            <p>Holistic medical and lifestyle strategies to address irregular periods, polycystic ovaries, acne, hirsutism, and insulin resistance.</p>
+            <ul class="service-bullets">
+              <li>Comprehensive metabolic panel analysis</li>
+              <li>Menstrual cycle regulation plans</li>
+              <li>Long-term endocrine wellness roadmap</li>
+            </ul>
+            <button type="button" class="service-wa-btn" data-service="PCOS &amp; Hormonal Disorders">
+              Inquire on WhatsApp <span>→</span>
+            </button>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="service-top-row">
+              <span class="service-number">05</span>
+              <div class="service-icon-box">✧</div>
+            </div>
+            <h3>Menopause &amp; Midlife Wellness</h3>
+            <p>Empathetic medical support for perimenopausal and postmenopausal transitions, bone density preservation, and cardiovascular health.</p>
+            <ul class="service-bullets">
+              <li>Hot flash &amp; sleep disturbance relief</li>
+              <li>Osteoporosis prevention &amp; DEXA scans</li>
+              <li>Hormone health &amp; lifestyle optimization</li>
+            </ul>
+            <button type="button" class="service-wa-btn" data-service="Menopause Management">
+              Inquire on WhatsApp <span>→</span>
+            </button>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="service-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="service-top-row">
+              <span class="service-number">06</span>
+              <div class="service-icon-box">⌁</div>
+            </div>
+            <h3>Minimally Invasive Surgery</h3>
+            <p>Advanced diagnostic and operative laparoscopy and hysteroscopy for ovarian cysts, fibroids, endometriosis, and abnormal uterine bleeding.</p>
+            <ul class="service-bullets">
+              <li>Small incisions &amp; swift recovery times</li>
+              <li>Minimal post-operative discomfort</li>
+              <li>Preservation of uterine &amp; ovarian tissues</li>
+            </ul>
+            <button type="button" class="service-wa-btn" data-service="Laparoscopic Surgery">
+              Inquire on WhatsApp <span>→</span>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery" id="gallery">
+
+      <div class="container">
+
+        <div class="section-heading center" data-aos="fade-up">
+          <div class="section-label">Clinic & Care Gallery</div>
+          <h2>Moments of Care & Healing</h2>
+          <p>
+            Experience our compassionate clinical setting, advanced diagnostic technology,
+            and dedicated spaces designed for motherhood and wellness.
+          </p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="gallery-filters" data-aos="fade-up">
+          <button class="gallery-filter-btn active" data-filter="all">All Photos</button>
+          <button class="gallery-filter-btn" data-filter="clinic">Clinic & Suites</button>
+          <button class="gallery-filter-btn" data-filter="maternity">Maternity & Newborn</button>
+          <button class="gallery-filter-btn" data-filter="care">Consultation & Care</button>
+          <button class="gallery-filter-btn" data-filter="equipment">Diagnostics</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+
+          <!-- 1: Consultation Suite -->
+          <div class="gallery-item" data-category="clinic" data-aos="fade-up" data-aos-delay="50">
+            <div class="gallery-thumb-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80"
+                alt="Doctor Consultation Suite"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-badge">🔍 View Photo</span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Clinic Suite</span>
+              <h4>Doctor Consultation Suite</h4>
+              <p>A tranquil, private environment for in-depth patient consultations and health guidance.</p>
+            </div>
+          </div>
+
+          <!-- 2: Reception & Patient Lounge -->
+          <div class="gallery-item" data-category="clinic" data-aos="fade-up" data-aos-delay="100">
+            <div class="gallery-thumb-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=800&q=80"
+                alt="Reception & Patient Lounge"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-badge">🔍 View Photo</span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Reception</span>
+              <h4>Warm Patient Lounge</h4>
+              <p>Welcoming, hygienic, and relaxing waiting areas ensuring comfort for mothers and families.</p>
+            </div>
+          </div>
+
+          <!-- 3: Maternity & Newborn Care -->
+          <div class="gallery-item" data-category="maternity" data-aos="fade-up" data-aos-delay="150">
+            <div class="gallery-thumb-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=800&q=80"
+                alt="Newborn & Mother Care"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-badge">🔍 View Photo</span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag maternity">Maternity Care</span>
+              <h4>Mother & Newborn Bonding</h4>
+              <p>Specialized post-delivery care focused on newborn wellness and maternal recovery.</p>
+            </div>
+          </div>
+
+          <!-- 4: Clinical Facilities -->
+          <div class="gallery-item" data-category="clinic" data-aos="fade-up" data-aos-delay="200">
+            <div class="gallery-thumb-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80"
+                alt="Modern Hospital & Clinical Care"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-badge">🔍 View Photo</span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Facility</span>
+              <h4>Modern Clinical Corridors</h4>
+              <p>Spacious, clean, and international standard infrastructure at Akhil Memorial Hospital.</p>
+            </div>
+          </div>
+
+          <!-- 5: Patient Consultation -->
+          <div class="gallery-item" data-category="care" data-aos="fade-up" data-aos-delay="250">
+            <div class="gallery-thumb-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=800&q=80"
+                alt="Personalised Patient Care"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-badge">🔍 View Photo</span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Patient Care</span>
+              <h4>Compassionate Care</h4>
+              <p>Every concern is heard with patience, empathetic listening, and clinical expertise.</p>
+            </div>
+          </div>
+
+          <!-- 6: Ultrasound & Diagnostics -->
+          <div class="gallery-item" data-category="equipment" data-aos="fade-up" data-aos-delay="300">
+            <div class="gallery-thumb-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80"
+                alt="Ultrasound & Diagnostic Suite"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-badge">🔍 View Photo</span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag equipment">Diagnostics</span>
+              <h4>Ultrasound & Fetal Monitoring</h4>
+              <p>High-resolution sonography and diagnostic equipment for prenatal care and gynecological health.</p>
+            </div>
+          </div>
+
+          <!-- 7: Clinical Guidance -->
+          <div class="gallery-item" data-category="care" data-aos="fade-up" data-aos-delay="350">
+            <div class="gallery-thumb-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80"
+                alt="Evidence-Based Medical Care"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-badge">🔍 View Photo</span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Consultation</span>
+              <h4>Evidence-Based Treatment</h4>
+              <p>Modern clinical data tracking for safe pregnancies and personalized gynecological therapies.</p>
+            </div>
+          </div>
+
+          <!-- 8: Sterile Procedure Suite -->
+          <div class="gallery-item" data-category="equipment" data-aos="fade-up" data-aos-delay="400">
+            <div class="gallery-thumb-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80"
+                alt="Advanced Sterile Setup"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-badge">🔍 View Photo</span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag equipment">Equipment</span>
+              <h4>Advanced Surgical Suite</h4>
+              <p>Sterile laparoscopic and obstetric delivery suites maintaining rigorous safety protocols.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="galleryLightbox" class="gallery-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+      <div class="lightbox-content">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">&times;</button>
+        <img src="" alt="" id="lightboxImg" class="lightbox-img" />
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+    </div>
+
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+
+      <div class="container">
+
+        <div class="section-heading center" data-aos="fade-up">
+          <div class="section-label">Patient Stories</div>
+          <h2>Care that makes a difference.</h2>
+          <p>
+            Replace these sample testimonials with verified patient reviews.
+          </p>
+        </div>
+
+        <div class="testimonial-slider">
+
+          <div class="testimonial-track" id="testimonialTrack">
+
+            <!-- Slide 1 -->
+            <div class="testimonial-slide">
+              <div class="quote-card">
+                <div class="quote-mark">“</div>
+                <h3>Warm, reassuring &amp; deeply experienced.</h3>
+              </div>
+
+              <div class="review-card">
+                <div class="verified-patient-badge">
+                  <span>✓</span> Verified Patient • Normal Delivery Care
+                </div>
+                <div class="review-stars">
+                  ★★★★★ <span class="review-score">5.0 / 5.0</span>
+                </div>
+
+                <p class="review-text">
+                  “Dr. Uma Sharma made every antenatal appointment feel comfortable and deeply reassuring. Her 45 years of experience was evident in every answer. She guided us smoothly through a healthy normal delivery.”
+                </p>
+
+                <div class="review-author">
+                  <div class="avatar">AM</div>
+                  <div>
+                    <strong>Ananya Mukherjee</strong>
+                    <span>First-time Mother • Akhil Memorial Hospital</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="quote-card">
+                <div class="quote-mark">“</div>
+                <h3>Exceptional clinical care with genuine empathy.</h3>
+              </div>
+
+              <div class="review-card">
+                <div class="verified-patient-badge">
+                  <span>✓</span> Verified Patient • High-Risk Pregnancy Care
+                </div>
+                <div class="review-stars">
+                  ★★★★★ <span class="review-score">5.0 / 5.0</span>
+                </div>
+
+                <p class="review-text">
+                  “I had multiple complications and gestational diabetes. Other clinics made us feel frightened, but Dr. Sharma gave us confidence with her calm expertise. We now have a thriving baby boy!”
+                </p>
+
+                <div class="review-author">
+                  <div class="avatar">RK</div>
+                  <div>
+                    <strong>Ritu Kapoor</strong>
+                    <span>High-Risk Maternity Patient</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="quote-card">
+                <div class="quote-mark">“</div>
+                <h3>A trusted family doctor for three generations.</h3>
+              </div>
+
+              <div class="review-card">
+                <div class="verified-patient-badge">
+                  <span>✓</span> Verified Patient • Conception &amp; Hormonal Care
+                </div>
+                <div class="review-stars">
+                  ★★★★★ <span class="review-score">5.0 / 5.0</span>
+                </div>
+
+                <p class="review-text">
+                  “My mother was delivered by Dr. Sharma, and 28 years later she guided me through my PCOS and successful pregnancy. Her compassion and medical acumen are truly irreplaceable.”
+                </p>
+
+                <div class="review-author">
+                  <div class="avatar">PS</div>
+                  <div>
+                    <strong>Priya Sengupta</strong>
+                    <span>Reproductive Care &amp; Maternity</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="slider-controls-wrap">
+          <button type="button" class="slider-nav-btn" id="sliderPrevBtn" aria-label="Previous review">←</button>
+          <div class="slider-controls">
+            <button class="slider-dot active" data-slide="0" aria-label="Review slide 1"></button>
+            <button class="slider-dot" data-slide="1" aria-label="Review slide 2"></button>
+            <button class="slider-dot" data-slide="2" aria-label="Review slide 3"></button>
+          </div>
+          <button type="button" class="slider-nav-btn" id="sliderNextBtn" aria-label="Next review">→</button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT & APPOINTMENTS -->
+    <section class="contact" id="contact">
+
+      <div class="container">
+
+        <div class="section-heading" data-aos="fade-up">
+          <div class="section-label">CONSULTATION &amp; APPOINTMENTS</div>
+          <h2>Schedule Your Personalized Care.</h2>
+          <p>
+            Experience unhurried consultations in an environment designed for your comfort, privacy, and peace of mind.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Left: Clinic Info Suite -->
+          <div class="contact-info" data-aos="fade-right">
+
+            <h3>Clinic Information</h3>
+            <p class="contact-intro">Senior Gynecology &amp; Obstetrics Department</p>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Hospital Location</strong>
+                <span>
+                  Akhil Memorial Hospital<br>
+                  Women’s Health &amp; Maternity Wing
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Direct Consultation Desk</strong>
+                <a href="tel:+919968777473">+91 99687 77473</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">💬</div>
+              <div>
+                <strong>WhatsApp Desk (Direct Inquiries)</strong>
+                <a href="https://wa.me/919968777473" target="_blank">+91 99687 77473 (Instant Support)</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">✉</div>
+              <div>
+                <strong>Official Email</strong>
+                <a href="mailto:contact@drumasharma.com">contact@drumasharma.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🕒</div>
+              <div>
+                <strong>Consultation Hours</strong>
+                <span>
+                  Monday – Saturday: 10:00 AM – 6:00 PM<br>
+                  Sunday: Closed (Emergency on Call)
+                </span>
+              </div>
+            </div>
+
+            <!-- Luxury Map & Directions Card -->
+            <div class="map-card-luxury">
+              <strong>Akhil Memorial Hospital</strong>
+              <p>State-of-the-art Women’s Health, Maternity &amp; Neonatal Care Facility</p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Akhil+Memorial+Hospital"
+                target="_blank"
+                rel="noopener"
+                class="btn-maps"
+              >
+                <span>📍</span> Open in Google Maps ↗
+              </a>
+            </div>
+
+          </div>
+
+
+          <!-- Right: Appointment Request Form -->
+          <div class="contact-form" data-aos="fade-left">
+
+            <h3>Request an Appointment</h3>
+            <p class="contact-intro">
+              Enter your details below and our medical reception team will promptly confirm your preferred slot.
+            </p>
+
+            <form id="appointmentForm">
+
+              <div class="floating-field">
+                <input
+                  id="patientName"
+                  type="text"
+                  placeholder=" "
+                  required
+                />
+                <label for="patientName">Patient Full Name *</label>
+              </div>
+
+              <div class="floating-field">
+                <input
+                  id="patientPhone"
+                  type="tel"
+                  placeholder=" "
+                  required
+                />
+                <label for="patientPhone">Contact Number (WhatsApp Preferred) *</label>
+              </div>
+
+              <div class="floating-field">
+                <select id="patientService" required>
+                  <option value="" disabled selected hidden></option>
+                  <option value="Prenatal & Postnatal Care">Prenatal &amp; Postnatal Care</option>
+                  <option value="High-Risk Pregnancy Management">High-Risk Pregnancy Management</option>
+                  <option value="Fertility & Conception Counseling">Fertility &amp; Conception Counseling</option>
+                  <option value="PCOS & Hormonal Disorders">PCOS &amp; Hormonal Balance</option>
+                  <option value="Menopause Management">Menopause &amp; Midlife Wellness</option>
+                  <option value="Laparoscopic Surgery">Minimally Invasive Laparoscopy</option>
+                  <option value="Routine Gynecological Checkup">Routine Gynecological Checkup</option>
+                </select>
+                <label for="patientService">Select Clinical Service *</label>
+              </div>
+
+              <div class="floating-field">
+                <input
+                  id="patientEmail"
+                  type="email"
+                  placeholder=" "
+                />
+                <label for="patientEmail">Email Address (Optional)</label>
+              </div>
+
+              <div class="floating-field">
+                <textarea
+                  id="patientMessage"
+                  placeholder=" "
+                ></textarea>
+                <label for="patientMessage">
+                  Brief Medical History / Notes
+                </label>
+              </div>
+
+              <div class="form-btn-row">
+                <button
+                  class="btn-submit-apt"
+                  type="submit"
+                >
+                  <span>✦</span> Submit Request
+                </button>
+
+                <button
+                  type="button"
+                  class="btn-wa-direct"
+                  id="contactWaBtn"
+                >
+                  <span>💬</span> WhatsApp Form
+                </button>
+              </div>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+          <a href="#home" class="logo">
+            <div class="logo-icon">✚</div>
+            <div class="logo-text">
+              <span>Dr. Uma Sharma</span>
+              <small>Gynecologist & Obstetrician</small>
+            </div>
+          </a>
+
+          <p class="footer-about">
+            Compassionate, personalised women's healthcare with
+            experience across obstetrics, gynecology and reproductive
+            medicine.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Appointments</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">Google Business</a>
+          <a href="#contact">Contact Clinic</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>
+          © 2026 Dr. Uma Sharma. All rights reserved.
+        </span>
+
+        <span>
+          Medical Disclaimer: The health and clinical information on this website is for
+          educational purposes and is not a substitute for individual medical consultation,
+          diagnosis, or treatment from a qualified physician.
+        </span>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- BACK TO TOP FLOATING BUTTON -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Back to top" title="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- EMERGENCY -->
+  <a
+    class="emergency"
+    href="tel:+919968777473"
+    title="Direct Emergency Line"
+  >
+    <span class="emergency-dot"></span>
+    Emergency Contact
+  </a>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <div class="whatsapp-float-wrap">
+    <button id="whatsappOpenBtn" class="whatsapp-float" aria-label="Chat on WhatsApp" title="Chat on WhatsApp (+91 99687 77473)">
+      <span class="whatsapp-pulse"></span>
+      <svg class="whatsapp-icon" viewBox="0 0 32 32" width="32" height="32" fill="currentColor">
+        <path d="M16.002 2C8.28 2 2 8.28 2 16c0 2.72.775 5.257 2.115 7.41L2.05 30l6.775-2.035A13.916 13.916 0 0016.002 30C23.72 30 30 23.72 30 16S23.72 2 16.002 2zm8.01 19.825c-.34.95-1.71 1.77-2.79 2.01-.73.16-1.68.29-4.88-1.04-4.09-1.69-6.72-5.83-6.93-6.1-.2-.28-1.66-2.22-1.66-4.23s1.05-3 1.43-3.41c.38-.41.83-.51 1.11-.51.28 0 .55.01.79.02.26.01.6.09.93.88.35.83 1.18 2.88 1.28 3.09.1.21.17.46.03.73-.13.28-.21.46-.42.7-.21.25-.44.55-.63.74-.21.21-.43.43-.18.86.24.43 1.09 1.8 2.34 2.91 1.61 1.43 2.96 1.88 3.39 2.09.42.21.68.17.93-.11.26-.29 1.1-1.28 1.39-1.72.29-.44.59-.37.99-.22.4.15 2.53 1.19 2.96 1.41.44.22.73.33.84.51.1.19.1 1.07-.24 2.02z"/>
+      </svg>
+      <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
+    </button>
+  </div>
+
+  <!-- WHATSAPP CONSULTATION POPUP MODAL -->
+  <div id="whatsappModal" class="wa-modal" aria-hidden="true" role="dialog">
+    <div class="wa-modal-backdrop" id="waModalBackdrop"></div>
+    <div class="wa-modal-card">
+      <div class="wa-modal-header">
+        <div class="wa-header-info">
+          <div class="wa-avatar">
+            <svg viewBox="0 0 32 32" width="24" height="24" fill="#ffffff">
+              <path d="M16.002 2C8.28 2 2 8.28 2 16c0 2.72.775 5.257 2.115 7.41L2.05 30l6.775-2.035A13.916 13.916 0 0016.002 30C23.72 30 30 23.72 30 16S23.72 2 16.002 2zm8.01 19.825c-.34.95-1.71 1.77-2.79 2.01-.73.16-1.68.29-4.88-1.04-4.09-1.69-6.72-5.83-6.93-6.1-.2-.28-1.66-2.22-1.66-4.23s1.05-3 1.43-3.41c.38-.41.83-.51 1.11-.51.28 0 .55.01.79.02.26.01.6.09.93.88.35.83 1.18 2.88 1.28 3.09.1.21.17.46.03.73-.13.28-.21.46-.42.7-.21.25-.44.55-.63.74-.21.21-.43.43-.18.86.24.43 1.09 1.8 2.34 2.91 1.61 1.43 2.96 1.88 3.39 2.09.42.21.68.17.93-.11.26-.29 1.1-1.28 1.39-1.72.29-.44.59-.37.99-.22.4.15 2.53 1.19 2.96 1.41.44.22.73.33.84.51.1.19.1 1.07-.24 2.02z"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Dr. Uma Sharma Clinic</h4>
+            <p class="wa-status"><span class="wa-status-dot"></span> Online | Quick WhatsApp Desk</p>
+          </div>
+        </div>
+        <button id="waModalClose" class="wa-close" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="wa-modal-body">
+        <p class="wa-intro">
+          Fill in your details below and we will prepare a direct WhatsApp consultation request for Dr. Uma Sharma's clinic desk (<strong>+91 9968777473</strong>).
+        </p>
+
+        <form id="whatsappForm" class="wa-form">
+          <div class="wa-input-group">
+            <label for="waPatientName">Patient Full Name <span class="req">*</span></label>
+            <input type="text" id="waPatientName" class="wa-input" placeholder="e.g. Priya Sharma" required />
+          </div>
+
+          <div class="wa-input-group">
+            <label for="waPhone">WhatsApp Mobile Number <span class="req">*</span></label>
+            <input type="tel" id="waPhone" class="wa-input" placeholder="e.g. 9876543210" pattern="[0-9]{10}" title="Please enter a 10-digit mobile number" required />
+          </div>
+
+          <div class="wa-input-group">
+            <label for="waService">Service / Consultation Needed <span class="req">*</span></label>
+            <select id="waService" class="wa-select" required>
+              <option value="" disabled selected>Select service or reason for visit</option>
+              <option value="Pregnancy & Antenatal Care">Pregnancy & Antenatal Care</option>
+              <option value="High-Risk Pregnancy Consultation">High-Risk Pregnancy Consultation</option>
+              <option value="Normal / C-Section Delivery Query">Normal / C-Section Delivery Query</option>
+              <option value="Infertility & Conception Guidance">Infertility & Conception Guidance</option>
+              <option value="PCOD / PCOS & Hormonal Health">PCOD / PCOS & Hormonal Health</option>
+              <option value="Routine Gynecological Checkup">Routine Gynecological Checkup</option>
+              <option value="Ultrasound & Fetal Diagnostics">Ultrasound & Fetal Diagnostics</option>
+              <option value="Menopause Care & Wellness">Menopause Care & Wellness</option>
+              <option value="General Women Health Consultation">General Consultation</option>
+            </select>
+          </div>
+
+          <div class="wa-row">
+            <div class="wa-input-group">
+              <label for="waDate">Preferred Date</label>
+              <input type="date" id="waDate" class="wa-input" />
+            </div>
+
+            <div class="wa-input-group">
+              <label for="waSlot">Preferred Slot</label>
+              <select id="waSlot" class="wa-select">
+                <option value="Any Available Time">Any Available Time</option>
+                <option value="Morning (10:00 AM – 01:00 PM)">Morning (10:00 AM – 01:00 PM)</option>
+                <option value="Afternoon (01:00 PM – 04:00 PM)">Afternoon (01:00 PM – 04:00 PM)</option>
+                <option value="Evening (05:00 PM – 08:00 PM)">Evening (05:00 PM – 08:00 PM)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="wa-input-group">
+            <label for="waMessage">Notes / Symptoms (Optional)</label>
+            <textarea id="waMessage" class="wa-textarea" rows="2" placeholder="Briefly describe your symptoms or query..."></textarea>
+          </div>
+
+          <button type="submit" class="wa-submit-btn">
+            <svg viewBox="0 0 32 32" width="20" height="20" fill="currentColor">
+              <path d="M16.002 2C8.28 2 2 8.28 2 16c0 2.72.775 5.257 2.115 7.41L2.05 30l6.775-2.035A13.916 13.916 0 0016.002 30C23.72 30 30 23.72 30 16S23.72 2 16.002 2zm8.01 19.825c-.34.95-1.71 1.77-2.79 2.01-.73.16-1.68.29-4.88-1.04-4.09-1.69-6.72-5.83-6.93-6.1-.2-.28-1.66-2.22-1.66-4.23s1.05-3 1.43-3.41c.38-.41.83-.51 1.11-.51.28 0 .55.01.79.02.26.01.6.09.93.88.35.83 1.18 2.88 1.28 3.09.1.21.17.46.03.73-.13.28-.21.46-.42.7-.21.25-.44.55-.63.74-.21.21-.43.43-.18.86.24.43 1.09 1.8 2.34 2.91 1.61 1.43 2.96 1.88 3.39 2.09.42.21.68.17.93-.11.26-.29 1.1-1.28 1.39-1.72.29-.44.59-.37.99-.22.4.15 2.53 1.19 2.96 1.41.44.22.73.33.84.51.1.19.1 1.07-.24 2.02z"/>
+            </svg>
+            <span>Send Details to WhatsApp →</span>
+          </button>
+          <p class="wa-form-note">🔒 Your inquiry will open WhatsApp directly with recipient 9968777473</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+
+    /* ================= PRELOADER ================= */
+
+    window.addEventListener("load", () => {
+      setTimeout(() => {
+        document.getElementById("preloader").classList.add("hide");
+      }, 700);
+    });
+
+
+    /* ================= AOS ================= */
+
+    AOS.init({
+      duration: 750,
+      once: true,
+      offset: 80
+    });
+
+
+    /* ================= MOBILE NAV ================= */
+
+    const mobileMenu = document.getElementById("mobileMenu");
+    const navLinks = document.getElementById("navLinks");
+
+    mobileMenu.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+      });
+    });
+
+
+    /* ================= GALLERY FILTER & LIGHTBOX ================= */
+
+    const filterButtons = document.querySelectorAll(".gallery-filter-btn");
+    const galleryItems = document.querySelectorAll(".gallery-item");
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const filter = btn.dataset.filter;
+
+        galleryItems.forEach(item => {
+          if (filter === "all" || item.dataset.category === filter) {
+            item.style.display = "flex";
+            item.style.animation = "fadeIn 0.4s ease";
+          } else {
+            item.style.display = "none";
+          }
+        });
+      });
+    });
+
+    const galleryLightbox = document.getElementById("galleryLightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxClose = document.getElementById("lightboxClose");
+    const lightboxBackdrop = document.getElementById("lightboxBackdrop");
+
+    galleryItems.forEach(item => {
+      item.addEventListener("click", () => {
+        const img = item.querySelector("img");
+        const title = item.querySelector("h4").textContent;
+        const tag = item.querySelector(".gallery-tag").textContent;
+
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = `${tag} • ${title}`;
+        galleryLightbox.classList.add("active");
+        document.body.style.overflow = "hidden";
+      });
+    });
+
+    function closeLightbox() {
+      galleryLightbox.classList.remove("active");
+      document.body.style.overflow = "";
+    }
+
+    if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+    if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && galleryLightbox && galleryLightbox.classList.contains("active")) {
+        closeLightbox();
+      }
+    });
+
+
+    /* ================= SCROLL PROGRESS, NAVBAR SCROLL & BACK TO TOP ================= */
+
+    const scrollProgressBar = document.getElementById("scrollProgressBar");
+    const mainNavbar = document.getElementById("mainNavbar");
+    const backToTopBtn = document.getElementById("backToTopBtn");
+
+    window.addEventListener("scroll", () => {
+      const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+
+      if (scrollProgressBar) {
+        scrollProgressBar.style.width = scrolled + "%";
+      }
+
+      if (mainNavbar) {
+        if (winScroll > 35) {
+          mainNavbar.classList.add("scrolled");
+        } else {
+          mainNavbar.classList.remove("scrolled");
+        }
+      }
+
+      if (backToTopBtn) {
+        if (winScroll > 320) {
+          backToTopBtn.classList.add("visible");
+        } else {
+          backToTopBtn.classList.remove("visible");
+        }
+      }
+    });
+
+    if (backToTopBtn) {
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+      });
+    }
+
+
+    /* ================= WHATSAPP FLOATING BUTTON & POPUP MODAL ================= */
+
+    const whatsappModal = document.getElementById("whatsappModal");
+    const whatsappOpenBtn = document.getElementById("whatsappOpenBtn");
+    const heroWaBtn = document.getElementById("heroWaBtn");
+    const waModalClose = document.getElementById("waModalClose");
+    const waModalBackdrop = document.getElementById("waModalBackdrop");
+    const whatsappForm = document.getElementById("whatsappForm");
+    const contactWaBtn = document.getElementById("contactWaBtn");
+
+    function openWhatsAppModal(preSelectedService = "") {
+      if (!whatsappModal) return;
+      whatsappModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+
+      if (preSelectedService) {
+        const waServiceSelect = document.getElementById("waService");
+        if (waServiceSelect) {
+          for (let opt of waServiceSelect.options) {
+            if (
+              opt.value.toLowerCase().includes(preSelectedService.toLowerCase()) ||
+              preSelectedService.toLowerCase().includes(opt.value.toLowerCase())
+            ) {
+              waServiceSelect.value = opt.value;
+              break;
+            }
+          }
+        }
+      }
+
+      const nameInput = document.getElementById("waPatientName");
+      if (nameInput) {
+        setTimeout(() => nameInput.focus(), 150);
+      }
+    }
+
+    function closeWhatsAppModal() {
+      if (!whatsappModal) return;
+      whatsappModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    if (whatsappOpenBtn) {
+      whatsappOpenBtn.addEventListener("click", () => openWhatsAppModal());
+    }
+
+    if (heroWaBtn) {
+      heroWaBtn.addEventListener("click", () => openWhatsAppModal());
+    }
+
+    if (contactWaBtn) {
+      contactWaBtn.addEventListener("click", () => openWhatsAppModal());
+    }
+
+    // Connect all "Inquire on WhatsApp" service card buttons
+    document.querySelectorAll(".service-wa-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const serviceName = btn.dataset.service || "";
+        openWhatsAppModal(serviceName);
+      });
+    });
+
+    if (waModalClose) {
+      waModalClose.addEventListener("click", closeWhatsAppModal);
+    }
+
+    if (waModalBackdrop) {
+      waModalBackdrop.addEventListener("click", closeWhatsAppModal);
+    }
+
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && whatsappModal && whatsappModal.classList.contains("open")) {
+        closeWhatsAppModal();
+      }
+    });
+
+    if (whatsappForm) {
+      whatsappForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("waPatientName").value.trim();
+        const phone = document.getElementById("waPhone").value.trim();
+        const service = document.getElementById("waService").value;
+        const date = document.getElementById("waDate").value;
+        const slot = document.getElementById("waSlot").value;
+        const message = document.getElementById("waMessage").value.trim();
+
+        if (!name || !phone || !service) {
+          alert("Please fill in all required fields (Name, Phone, and Service).");
+          return;
+        }
+
+        // Target WhatsApp: 9968777473 (with India country code 91)
+        const targetNumber = "919968777473";
+
+        let formattedDate = date;
+        if (date) {
+          try {
+            const d = new Date(date + "T00:00:00");
+            formattedDate = d.toLocaleDateString("en-IN", {
+              day: "numeric",
+              month: "short",
+              year: "numeric"
+            });
+          } catch (err) {
+            formattedDate = date;
+          }
+        }
+
+        const lines = [
+          "🌸 *Dr. Uma Sharma Clinic — Consultation Inquiry* 🌸",
+          "",
+          `👤 *Patient Name:* ${name}`,
+          `📞 *Contact Number:* ${phone}`,
+          `🩺 *Requested Service:* ${service}`,
+          formattedDate ? `📅 *Preferred Date:* ${formattedDate}` : null,
+          slot ? `⏰ *Preferred Slot:* ${slot}` : null,
+          message ? `📝 *Patient Notes / Symptoms:* ${message}` : null,
+          "",
+          "_Sent via Official Clinic Website (drumasharma.com)_"
+        ].filter(line => line !== null);
+
+        const waText = lines.join("\n");
+        const waUrl = `https://api.whatsapp.com/send?phone=${targetNumber}&text=${encodeURIComponent(waText)}`;
+
+        // Open WhatsApp in a new tab/window
+        window.open(waUrl, "_blank");
+
+        closeWhatsAppModal();
+        whatsappForm.reset();
+      });
+    }
+
+
+    /* ================= TESTIMONIAL SLIDER ================= */
+
+    const track = document.getElementById("testimonialTrack");
+    const dots = document.querySelectorAll(".slider-dot");
+    const prevBtn = document.getElementById("sliderPrevBtn");
+    const nextBtn = document.getElementById("sliderNextBtn");
+
+    let currentSlide = 0;
+    const totalSlides = dots.length;
+
+    function showSlide(index) {
+      if (!track || totalSlides === 0) return;
+      currentSlide = (index + totalSlides) % totalSlides;
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+
+      dots.forEach(dot => dot.classList.remove("active"));
+      if (dots[currentSlide]) {
+        dots[currentSlide].classList.add("active");
+      }
+    }
+
+    dots.forEach(dot => {
+      dot.addEventListener("click", () => {
+        showSlide(parseInt(dot.dataset.slide));
+      });
+    });
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", () => {
+        showSlide(currentSlide - 1);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener("click", () => {
+        showSlide(currentSlide + 1);
+      });
+    }
+
+    // Auto-advance reviews every 7 seconds
+    let slideTimer = setInterval(() => {
+      showSlide(currentSlide + 1);
+    }, 7000);
+
+    const sliderContainer = document.querySelector(".testimonial-slider");
+    if (sliderContainer) {
+      sliderContainer.addEventListener("mouseenter", () => clearInterval(slideTimer));
+      sliderContainer.addEventListener("mouseleave", () => {
+        slideTimer = setInterval(() => {
+          showSlide(currentSlide + 1);
+        }, 7000);
+      });
+    }
+
+
+    /* ================= 3D PROFILE CARD TILT ================= */
+
+    const tiltCard = document.getElementById("tiltCard");
+    if (tiltCard && window.matchMedia("(pointer:fine)").matches) {
+      const card = tiltCard.querySelector(".profile-card-luxury") || tiltCard.querySelector(".profile-card");
+      if (card) {
+        tiltCard.addEventListener("mousemove", event => {
+          const rect = tiltCard.getBoundingClientRect();
+          const x = event.clientX - rect.left;
+          const y = event.clientY - rect.top;
+          const rotateY = ((x / rect.width) - .5) * 8;
+          const rotateX = ((y / rect.height) - .5) * -8;
+          card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+        });
+
+        tiltCard.addEventListener("mouseleave", () => {
+          card.style.transform = "rotateX(0deg) rotateY(0deg)";
+        });
+      }
+    }
+
+
+    /* ================= APPOINTMENT FORM ================= */
+
+    const appointmentForm = document.getElementById("appointmentForm");
+    if (appointmentForm) {
+      appointmentForm.addEventListener("submit", event => {
+        event.preventDefault();
+        const name = document.getElementById("patientName").value;
+        const phone = document.getElementById("patientPhone").value;
+        const service = document.getElementById("patientService") ? document.getElementById("patientService").value : "";
+
+        alert(
+          `Thank you, ${name}! Your appointment request for "${service || "Consultation"}" has been received. Our clinic reception at Akhil Memorial Hospital will call or WhatsApp you at ${phone} to confirm your appointment time.`
+        );
+
+        event.target.reset();
+      });
+    }
+
+
+    /* ================= PARALLAX ORBS ================= */
+
+    if (window.matchMedia("(pointer:fine)").matches) {
+      window.addEventListener("mousemove", event => {
+        const x = (event.clientX / window.innerWidth - .5);
+        const y = (event.clientY / window.innerHeight - .5);
+
+        const o1 = document.querySelector(".orb-1");
+        const o2 = document.querySelector(".orb-2");
+        const o3 = document.querySelector(".orb-3");
+
+        if (o1) o1.style.transform = `translate(${x * 25}px, ${y * 25}px)`;
+        if (o2) o2.style.transform = `translate(${x * -18}px, ${y * -18}px)`;
+        if (o3) o3.style.transform = `translate(${x * 35}px, ${y * 35}px)`;
+      });
+    }
+
+  </script>
+
+</body>
+</html>
